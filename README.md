@@ -2,10 +2,6 @@
   <img height="150" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3Y2NnV2czByOXM4dDFjYXZpb2g1YXFzMWtmdTBjYjEzOG1keTdtYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L1R1tvI9svkIWwpVYr/giphy.gif"  />
 </div>
 
-# 💫 About Me:
-Hello! I'm 𝐍𝐮𝐫𝐬𝐲𝐚𝐦𝐬𝐢𝐚𝐡 𝐅𝐚𝐣𝐫𝐢𝐚𝐡, but you can call me 𝐈𝐬𝐦𝐢. I am a 8th-semester Informatics Engineering student at Pamulang University with an interest in UI/UX Design and technology. I focus on designing user-friendly interfaces, wireframing, prototyping, and conducting user research to create seamless digital experiences.✨
-
-
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nrsyamfjr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nrsyamfjr) 
 
