@@ -33,7 +33,7 @@ nursyamsiah = {
 
 | Area | Tools |
 |---|---|
-| **Web Development** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,php,laravel,bootstrap" height="40" alt="HTML, CSS, JavaScript, TypeScript, React, PHP, Laravel, Bootstrap" /> |
+| **Web Development** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,php,laravel,bootstrap" height="40" alt="Web development tools" /> |
 | **Data & Programming** | <img src="https://skillicons.dev/icons?i=py,mysql" height="40" alt="Python, MySQL" /> Excel · JSON · Data analysis · Reporting |
 | **QA & Testing** | <img src="https://skillicons.dev/icons?i=selenium,postman" height="40" alt="Selenium, Postman" /> Pytest · Qase · Jira |
 | **IT & Networking** | Cisco Packet Tracer · IP addressing · Router & switch configuration |
@@ -41,19 +41,25 @@ nursyamsiah = {
 
 ## 📊 GitHub Activity
 
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iseumyy&theme=github_dark" alt="GitHub stats" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iseumyy&theme=github_dark" alt="Languages" />
-
-<img src="https://streak-stats.demolab.com?user=iseumyy&theme=github-dark-blue&hide_border=true" alt="Streak" />
-
-<img src="https://raw.githubusercontent.com/iseumyy/iseumyy/output/snake.svg" width="100%" alt="Contribution snake animation" />
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iseumyy&theme=github_dark" alt="Stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=iseumyy&theme=github_dark&utcOffset=7" alt="Productive time" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iseumyy&theme=github_dark" alt="Languages by repo" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iseumyy&theme=github_dark" alt="Languages by commit" />
+  <img width="99%" src="https://streak-stats.demolab.com?user=iseumyy&theme=github-dark-blue&hide_border=true" alt="Streak" />
+  <img width="99%" src="https://raw.githubusercontent.com/iseumyy/iseumyy/output/snake.svg" alt="Contribution snake" />
+</p>
 
 ## 💌 Let's Connect
+
+<div align="center">
 
 <a href="https://izeemi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-164E58?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/nursyamsiahfajriah/"><img src="https://img.shields.io/badge/LinkedIn-285B63?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:nursyamsiahfajriah1@gmail.com"><img src="https://img.shields.io/badge/Email-68777A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://instagram.com/nrsyamfjr"><img src="https://img.shields.io/badge/Instagram-B9A99A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
+<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=iseumyy&label=PROFILE%20VIEWS&color=164E58&style=flat-square" alt="Profile views" />
 
