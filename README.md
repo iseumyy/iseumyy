@@ -17,8 +17,6 @@
 <a href="mailto:nursyamsiahfajriah1@gmail.com"><img src="https://img.shields.io/badge/Email-68777A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://instagram.com/nrsyamfjr"><img src="https://img.shields.io/badge/Instagram-B9A99A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
-[About](#-about-me) · [Skills](#️-skills) · [Project](#-featured-project) · [Stats](#-github-activity)
-
 </div>
 
 ## 👩‍💻 About Me
@@ -42,18 +40,6 @@ nursyamsiah = {
 | **QA & Testing** | <img src="https://skillicons.dev/icons?i=selenium,postman" height="40" alt="Selenium, Postman" /> Pytest · Qase · Jira |
 | **IT & Networking** | Cisco Packet Tracer · IP addressing · Router & switch configuration |
 | **Design & Tools** | <img src="https://skillicons.dev/icons?i=figma,git,github,vscode" height="40" alt="Figma, Git, GitHub, VS Code" /> Canva · XAMPP · Laragon |
-
-## 🚀 Featured Project
-
-### 🧪 QA Portfolio: SauceDemo
-
-Manual and automation testing practice.
-
-`Python` `Selenium` `Pytest` `Qase` `Jira`
-
-[**Explore repository →**](https://github.com/iseumyy/QA-Portfolio-SauceDemo)
-
-<div align="center">
 
 ## 📊 GitHub Activity
 
