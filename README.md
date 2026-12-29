@@ -72,8 +72,6 @@ nursyamsiah = {
 <a href="mailto:nursyamsiahfajriah1@gmail.com"><img src="https://img.shields.io/badge/Email-68777A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://instagram.com/nrsyamfjr"><img src="https://img.shields.io/badge/Instagram-B9A99A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
-<br><br>
-
 <img src="https://komarev.com/ghpvc/?username=iseumyy&label=PROFILE%20VIEWS&color=164E58&style=flat-square" alt="Profile views" />
 
 </div>
