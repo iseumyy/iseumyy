@@ -35,31 +35,31 @@ nursyamsiah = {
 
 **Web Development**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,php,laravel,bootstrap" height="48" alt="HTML, CSS, JavaScript, TypeScript, React, PHP, Laravel, Bootstrap" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,php,laravel,bootstrap" height="32" alt="HTML, CSS, JavaScript, TypeScript, React, PHP, Laravel, Bootstrap" />
 
 **Data & Programming**
 
-<img src="https://skillicons.dev/icons?i=py,mysql" height="48" alt="Python, MySQL" />&nbsp;
-<img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" height="48" alt="Excel" title="Excel" />&nbsp;
-<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/json/json-original.svg" height="48" alt="JSON" title="JSON" />
+<img src="https://skillicons.dev/icons?i=py,mysql" height="32" alt="Python, MySQL" />&nbsp;
+<img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" height="32" alt="Excel" title="Excel" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/json/json-original.svg" height="32" alt="JSON" title="JSON" />
 
 **QA & Testing**
 
-<img src="https://skillicons.dev/icons?i=selenium,postman" height="48" alt="Selenium, Postman" />&nbsp;
-<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/pytest/pytest-original.svg" height="48" alt="Pytest" title="Pytest" />&nbsp;
-<img src="https://cdn.simpleicons.org/qase/7C69F5" height="48" alt="Qase" title="Qase" />&nbsp;
-<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/jira/jira-original.svg" height="48" alt="Jira" title="Jira" />
+<img src="https://skillicons.dev/icons?i=selenium,postman" height="32" alt="Selenium, Postman" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/pytest/pytest-original.svg" height="32" alt="Pytest" title="Pytest" />&nbsp;
+<img src="https://cdn.simpleicons.org/qase/7C69F5" height="32" alt="Qase" title="Qase" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/jira/jira-original.svg" height="32" alt="Jira" title="Jira" />
 
 **IT & Networking**
 
-<img src="https://cdn.simpleicons.org/cisco/1BA0D7" height="48" alt="Cisco" title="Cisco Packet Tracer" />
+<img src="https://cdn.simpleicons.org/cisco/1BA0D7" height="32" alt="Cisco" title="Cisco Packet Tracer" />
 
 **Design & Tools**
 
-<img src="https://skillicons.dev/icons?i=figma,git,github,vscode" height="48" alt="Figma, Git, GitHub, VS Code" />&nbsp;
-<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/canva/canva-original.svg" height="48" alt="Canva" title="Canva" />&nbsp;
-<img src="https://cdn.simpleicons.org/xampp/FB7A24" height="48" alt="XAMPP" title="XAMPP" />&nbsp;
-<img src="https://cdn.simpleicons.org/laragon/0E83CD" height="48" alt="Laragon" title="Laragon" />
+<img src="https://skillicons.dev/icons?i=figma,git,github,vscode" height="32" alt="Figma, Git, GitHub, VS Code" />&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/canva/canva-original.svg" height="32" alt="Canva" title="Canva" />&nbsp;
+<img src="https://cdn.simpleicons.org/xampp/FB7A24" height="32" alt="XAMPP" title="XAMPP" />&nbsp;
+<img src="https://cdn.simpleicons.org/laragon/0E83CD" height="32" alt="Laragon" title="Laragon" />
 
 </div>
 
