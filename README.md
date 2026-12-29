@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101418,50:164E58,100:5EAAA8&height=200&section=header&text=Nursyamsiah%20Fajriah&fontSize=40&fontColor=DED5C5&animation=fadeIn&fontAlignY=35" width="100%" />
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=5EAAA8&center=true&vCenter=true&width=500&lines=Hello!+I'm+Nursyamsiah+%F0%9F%91%8B;Informatics+Engineering+Graduate;Exploring+QA+%26+Software+Testing;Data+%26+Business+Operations;Always+learning+%E2%9C%A8" alt="Typing animation" />
 
 <br>
@@ -58,7 +56,5 @@ nursyamsiah = {
 <a href="https://instagram.com/nrsyamfjr"><img src="https://img.shields.io/badge/Instagram-B9A99A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=iseumyy&label=PROFILE%20VIEWS&color=164E58&style=flat-square" alt="Profile views" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101418,50:164E58,100:5EAAA8&height=120&section=footer" width="100%" />
 
 </div>
