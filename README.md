@@ -39,17 +39,6 @@ nursyamsiah = {
 | **IT & Networking** | Cisco Packet Tracer · IP addressing · Router & switch configuration |
 | **Design & Tools** | <img src="https://skillicons.dev/icons?i=figma,git,github,vscode" height="40" alt="Figma, Git, GitHub, VS Code" /> Canva · XAMPP · Laragon |
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iseumyy&theme=github_dark" alt="Stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=iseumyy&theme=github_dark&utcOffset=7" alt="Productive time" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iseumyy&theme=github_dark" alt="Languages by repo" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iseumyy&theme=github_dark" alt="Languages by commit" />
-  <img width="99%" src="https://streak-stats.demolab.com?user=iseumyy&theme=github-dark-blue&hide_border=true" alt="Streak" />
-  <img width="99%" src="https://raw.githubusercontent.com/iseumyy/iseumyy/output/snake.svg" alt="Contribution snake" />
-</p>
-
 ## 💌 Let's Connect
 
 <div align="center">
